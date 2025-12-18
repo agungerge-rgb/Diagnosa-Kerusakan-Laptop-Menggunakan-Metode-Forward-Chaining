@@ -1,0 +1,138 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+.navbar{
+position:fixed;
+top:0;
+width:100%;
+padding:18px 60px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#b71c1c;
+color:#fff;
+z-index:100;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.logo-box{
+width:38px;
+height:38px;
+background:linear-gradient(45deg,#ff9800,#ff3d00);
+border-radius:10px;
+}
+
+nav a{
+margin:0 14px;
+color:#fff;
+text-decoration:none;
+font-weight:500;
+}
+
+nav a.active{
+color:#ffeb3b;
+}
+
+.hero{
+height:45vh;
+background:linear-gradient(120deg,#b71c1c,#7f0000);
+margin-top:80px;
+}
+
+.content{
+display:flex;
+gap:50px;
+padding:80px 60px;
+align-items:center;
+}
+
+.content-image img{
+max-width:440px;
+border-radius:10px;
+}
+
+.diagnosa-question{
+min-height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+background:#eeeeee;
+padding-top:80px;
+}
+
+.diagnosa-buttons{
+display:flex;
+gap:30px;
+}
+
+.diagnosa-buttons button{
+width:160px;
+padding:14px 0;
+font-size:18px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+font-weight:600;
+}
+
+.btn-yes{background:#2e7d32;color:#fff;}
+.btn-no{background:#c62828;color:#fff;}
+
+.diagnosa-layout{
+min-height:100vh;
+padding:120px 60px;
+background:#eeeeee;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.diagnosa-info{
+max-width:700px;
+background:#fff;
+padding:40px;
+border-radius:16px;
+box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+
+.rule-box{
+margin:25px 0;
+padding:20px;
+background:#fbe9e7;
+border-left:6px solid #c62828;
+border-radius:10px;
+}
+
+.about-page{
+padding:140px 60px;
+text-align:center;
+}
+
+.about-grid{
+display:grid;
+grid-template-columns:repeat(5,1fr);
+gap:25px;
+max-width:900px;
+margin:0 auto;
+}
+
+.about-card{
+background:#fff;
+height:110px;
+border-radius:18px;
+display:flex;
+align-items:center;
+justify-content:center;
+font-weight:700;
+box-shadow:0 8px 25px rgba(0,0,0,0.12);
+}
